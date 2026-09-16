@@ -1,6 +1,6 @@
 (function () {
   const root = document.documentElement;
-  const storageKey = "klipo-site-language";
+  const storageKey = "pasteback-site-language";
   const toggles = document.querySelectorAll("[data-language-toggle]");
 
   function setLanguage(language) {
