@@ -1383,3 +1383,36 @@ body.home-page {
     background: var(--text);
   }
 }
+
+.home-page .download-meta {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.download-meta a,
+#mac-install a,
+#mac-install summary {
+  color: var(--blue-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#mac-install .step-card > div {
+  min-width: 0;
+}
+
+#mac-install summary {
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+#mac-install code {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  user-select: all;
+}

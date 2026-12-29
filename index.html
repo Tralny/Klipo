@@ -14,7 +14,7 @@
   <link rel="shortcut icon" type="image/png" href="assets/app-icon.png?v=20260811">
   <link rel="apple-touch-icon" href="assets/app-icon.png?v=20260811">
   <link rel="preload" as="image" href="assets/hero-devices.png?v=20260813-3" type="image/png" fetchpriority="high">
-  <link rel="stylesheet" href="assets/site.css?v=20260813-10">
+  <link rel="stylesheet" href="assets/site.css?v=mac108">
   <script>
     try {
       document.documentElement.dataset.lang = localStorage.getItem("klipo-site-language") || (navigator.language.toLowerCase().startsWith("zh") ? "zh" : "en");
@@ -60,12 +60,20 @@
           <li class="t-color"><span data-lang="zh">颜色</span><span data-lang="en">Colors</span></li>
         </ul>
         <ul class="platform-row reveal" aria-label="Supported platforms">
-          <li>iPhone</li><li>iPad</li><li>Mac</li><li>本机存储</li>
+          <li>iPhone</li><li>iPad</li><li>Mac</li><li><span data-lang="zh">本机存储</span><span data-lang="en">Local storage</span></li>
         </ul>
-        <div class="hero-actions reveal">
-          <a class="button button-primary" href="https://github.com/Tralny/Klipo" target="_blank" rel="noopener noreferrer"><span data-lang="zh">在 GitHub 上查看项目</span><span data-lang="en">View on GitHub</span></a>
-          <a class="button button-secondary" href="support.html"><span data-lang="zh">获得支持</span><span data-lang="en">Get support</span></a>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/Tralny/Klipo/releases/download/mac-v1.0.8/Klipo-1.0.8-macOS-universal.dmg" aria-describedby="mac-requirements">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+            <span data-lang="zh">下载 Mac 版</span><span data-lang="en">Download for Mac</span>
+          </a>
+          <a class="button button-secondary" href="https://github.com/Tralny/Klipo"><span data-lang="zh">在 GitHub 上查看</span><span data-lang="en">View on GitHub</span></a>
         </div>
+        <p class="download-meta" id="mac-requirements">
+          Klipo 1.0.8 · macOS 15+ · <span data-lang="zh">Apple 芯片和 Intel</span><span data-lang="en">Apple silicon and Intel</span> · 9.5 MB<br>
+          <span data-lang="zh">未经 Apple 公证，首次打开可能受限。</span><span data-lang="en">Not notarized by Apple. macOS may block first launch.</span>
+          <a href="support.html#mac-install"><span data-lang="zh">安装与校验</span><span data-lang="en">Installation and verification</span></a>
+        </p>
         <figure class="hero-shot reveal">
           <img src="assets/hero-devices.png?v=20260813-3" alt="Klipo 在 Mac、iPad 与 iPhone 上的界面" width="2360" height="1328" loading="eager" decoding="sync" fetchpriority="high">
         </figure>
